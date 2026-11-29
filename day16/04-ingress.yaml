@@ -1,0 +1,19 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: shop-ingress
+  namespace: prod
+spec:
+  # k3s 自带 traefik；若集群用 nginx-ingress，改成 nginx
+  ingressClassName: traefik
+  rules:
+    - host: shop.ghm.local
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: shop-svc
+                port:
+                  number: 8080
