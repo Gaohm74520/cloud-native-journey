@@ -40,7 +40,7 @@ shop-66786ff46-mlp7j    1/1     Running   0          3m
 
 | 项 | 值 |
 |---|---|
-| 操作系统 | openEuler 22.03 |
+| 操作系统 | RHEL 10 |
 | 集群 | k3s 单节点，节点名 `k3s-node1` |
 | 网络 | VMware NAT，节点 IP `192.168.191.129` |
 | Ingress Controller | traefik（k3s 自带） |
